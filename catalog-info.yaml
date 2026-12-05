@@ -1,0 +1,13 @@
+# The service in the platform's catalog (Backstage).
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: orders-api
+  annotations:
+    github.com/project-slug: gulinux86/orders-api
+    argocd/app-name: app-orders-api
+    backstage.io/kubernetes-namespace: app-orders-api
+spec:
+  type: service
+  owner: platform
+  lifecycle: experimental
