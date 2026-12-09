@@ -7,6 +7,8 @@ metadata:
     github.com/project-slug: gulinux86/orders-api
     argocd/app-name: app-orders-api
     backstage.io/kubernetes-namespace: app-orders-api
+    # The Kubernetes plugin finds the service's objects by this label (the chart sets it).
+    backstage.io/kubernetes-label-selector: app.kubernetes.io/name=orders-api
 spec:
   type: service
   owner: platform
